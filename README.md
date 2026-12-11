@@ -1,6 +1,6 @@
 ## 👋 A little about me...
 
-Australian software engineer. Close to 20 years of experience with very broad exposure to tech across the stack. Fluent across multiple languages, but native C++ is my main technical interest. Some of the stuff I've worked with over the years.
+Australian software engineer. Close to 20 years of experience with very broad exposure to tech across the stack. Fluent across multiple languages, but native C++ is my main technical interest.
 
 Some stuff I'm doing now:
 
@@ -8,8 +8,6 @@ Some stuff I'm doing now:
 * Learning 3D modelling, specifically Maya and 3DSMax;
 * Learning 2D graphics APIs, mainly D2D;
 * Working on a startup.
-
-My ethos? Only build what you need. Prefer understanding over speed of development. Always approach problems with fresh eyes, as you might stumble across new solutions you never thought about before. And have fun!
 
 <!--
 **yottaawesome/yottaawesome** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
